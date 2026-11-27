@@ -1,11 +1,11 @@
 {
-  "generated": "2026-11-27T10:09:34Z",
+  "generated": "2026-11-27T10:48:50Z",
   "image": "seerr",
   "tags": {
     "latest-aarch64": {
       "app_version": "3.5.2",
       "arch": "aarch64",
-      "generated": "2026-11-27T10:08:31Z",
+      "generated": "2026-11-27T10:47:37Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
