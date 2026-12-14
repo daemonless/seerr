@@ -18,12 +18,8 @@ Unified media request management (Plex, Jellyfin, Emby) on FreeBSD.
 | **Source** | [https://github.com/seerr-team/seerr](https://github.com/seerr-team/seerr) |
 | **Website** | [https://seerr.io/](https://seerr.io/) |
 
-## Version Tags
-| Tag | Description | Best For |
-| :--- | :--- | :--- |
-| `latest` | **Upstream Binary**. Built from official release. | Most users — recommended. |
-
 ## Prerequisites
+
 Before deploying, ensure your host environment is ready. See the [Quick Start Guide](https://daemonless.io/guides/quick-start) for host setup instructions.
 
 ## Deployment
@@ -407,6 +403,14 @@ OPTION from=ghcr.io/daemonless/seerr:${tag}
 ```
 
 Save the files above, then run `appjail-director up`.
+
+### Fjord
+
+Install and manage **Seerr** on FreeBSD with [fjord](https://fjord.daemonless.io):
+
+```bash
+fjord install seerr
+```
 Open `http://<server>:5055` from another machine (the server's own browser can't use a published port).
 
 ## Parameters
@@ -436,6 +440,11 @@ Open `http://<server>:5055` from another machine (the server's own browser can't
 | Port | Protocol | Description |
 |------|----------|-------------|
 | `5055` | TCP | Web UI |
+
+## Version Tags
+| Tag | Description | Best For |
+| :--- | :--- | :--- |
+| `latest` | **Upstream Binary**. Built from official release. | Most users — recommended. |
 
 **Architectures:** amd64, aarch64
 **User:** `bsd` (UID/GID via PUID/PGID, defaults to 1000:1000)
