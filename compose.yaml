@@ -3,7 +3,7 @@ name: seerr
 x-daemonless:
   title: "Seerr"
   icon: ":material-eye:"
-  category: "Media Management"
+  category: "Media Automation"
   description: "Unified media request management (Plex, Jellyfin, Emby) on FreeBSD."
   upstream_url: "https://github.com/seerr-team/seerr"
   web_url: "https://seerr.io/"
